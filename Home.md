@@ -26,8 +26,8 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 <a name="Configuration"></a>
 # Configuration instructions
 
-The configuration file is *com.castsoftware.labs.missingobjects.config.castxml*
-It is organized by object types. In this version, the object types must inherit metamodel category *CAST_SQL_MetricableQuery (139018)*.
+The configuration file is **com.castsoftware.labs.missingobjects.config.castxml**.
+It is organized by object types. In this version, the object types must inherit metamodel category **CAST_SQL_MetricableQuery (139018)**.
 
 Each object type has a set of Reference Patterns used to create the objects. Each reference pattern has a UNIQUE pattern_id. Each pair (parent, match) of the patterns will lead to the creation of a new object, whose parent is the object containing the match. The name of the object will be the pattern_id suffixed by a number. The text of the match will be stored in property CAST_SQL_MetricableQuery.sqlQuery(138293) of the object. For each pattern, an optional link type attribute also allows, if defined, to create a link from the parent to the object.
 
