@@ -10,7 +10,7 @@ This extension provides support for creating missing objects based on reference 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with AIP versions 8.3.52 and above. 
+This extension is compatible with AIP versions 8.3.40 and above. 
 It relies on Extension SDK.
 
 <a name="SupportedDBMS"></a>
