@@ -61,24 +61,8 @@ The execution of the reference pattern will create a Smart Reference Finder log 
 
 <a name="expect"></a>
 # What results can you expect?
-New links will be created.
-
-<a name="links"></a>
-## List of links between custom objects
-| link type       | Caller type     | Callee type     | Comment                                                         | 
-| ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| Aw              | Cobol Data      | Cobol Data      |  Access-write link(s) between the source and the target Cobol Data item(s) involved in MOVE, ADD, SUBTRACT, MULTIPLY, DIVIDE, COMPUTE, SET, STRING, UNSTRING statements. |
-
-<a name="graphical"></a>
-## Sample graphical view in Imaging
-
-![Sample graphical view showing the referencing and referenced data](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.linkmovedata/blob/0531c5513d524c7a0d88bce92628292fda5e90d7/LinkCreatedView.png)
-
-
-<a name="rules"></a>
-## List of quality rules
-none
-
+New objects will be created.
+Optionnally new links will be created from the objects containing the matches to the new objects
 
 <a name="KnownIssues"></a>
 # Known issues
@@ -86,12 +70,14 @@ none
 
 <a name="Limitations"></a>
 # Limitations and potential enhancements
-none
+* Object types must inherit category **CAST_SQL_MetricableQuery(139018)**
+* The text of the matches is sorted in a specific property of this category (**CAST_SQL_MetricableQuery.sqlQuery(138293)**)
+* Reference Patterns are run separately one after another : performance could be optimized by parsing files only once for multiple patterns
 
 
 <a name="RN"></a>
 # Release Notes
 
-## Version 1.0.3 Release Notes
+## Version 1.0.0 Release Notes
 * First published version.
-* Covers MOVE statements and creates links between COBOL Data artifacts.
+
