@@ -35,7 +35,7 @@ All patterns, including caller name filters and file filters, must be expressed 
 
 File **EXAMPLE_com.castsoftware.labs.missingobjects.config.castxml** provides an example for the use of every possible field in the reference pattern configuration.
 
-The configuration read in the file will be dumped into the main ApplicationExtensions log file.
+The configuration read in the file will be dumped into the main Application Extension log file.
 
 <a name="Operation"></a>
 # Operation instructions
@@ -43,7 +43,9 @@ The configuration read in the file will be dumped into the main ApplicationExten
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
 
-Perform a normal Mainframe Analyzers analysis.   
+Configure file **com.castsoftware.labs.missingobjects.config.castxml** as described above, then deliver it at the root path of one of the source file packages (typically folder *main_sources* for Console)
+
+Then analyze your application
 
 <a name="Analysis"></a>
 ## Analysis processing
@@ -51,11 +53,11 @@ Perform a normal Mainframe Analyzers analysis.
 At End of the analysis, the Extension Point "End Application" is launched.   
 
 <a name="Checks"></a>
-## Checks to be performed upon analysis
+## Logs and intermediate files
+The extension will create a Java property file in the LISA folder for each of the reference patterns. This property file is the input of the Smart Reference Finder. It can be found as &lt;LISA_FOLDER&gt;/application_uuid/com.castsoftware.labs.missing.objects/ref_finder_.properties.
 
-As for any analysis, the following checks must be performed in order to ensure correct results:       
-* Check the logs described below:   
-Application Extension log : check for any syntax error (Python Traceback) and report on number of links created.
+The execution of the reference pattern will create a Smart Reference Finder log file. The log file can be found as &lt;LISA_FOLDER&gt;/application_uuid/com.castsoftware.labs.missing.objects/logs/ref_finder_.log. The configuration of the reference pattern as read from the property file will be dumped into this log file.
+
 
 ![Sample log with correct execution and links found](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.linkmovedata/blob/0531c5513d524c7a0d88bce92628292fda5e90d7/LogFileSample.png)
 
