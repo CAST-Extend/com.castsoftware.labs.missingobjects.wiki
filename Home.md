@@ -5,19 +5,12 @@ Welcome to the com.castsoftware.labs.missingobjects wiki!
 
 <a name="introduction"></a>
 # Introduction 
-This extension helps track the flow of data in a Cobol program by creating links between Cobol Data items involved in specific statements: MOVE, ADD, SUBTRACT, MULTIPLY, DIVIDE, COMPUTE, SET, STRING, UNSTRING.
-It will create Aw (Access-write) links between the source(s) and target(s) Cobol Data items involved in those statments.
-
-<a name="situation"></a>
-# In what situation should you install this extension?
-When you need to track the flow of data resulting from those statements inside a COBOL program.
+This extension provides support for creating missing objects based on reference patterns. It relies on a global configuration file named com.castsoftware.labs.missingobjects.config.castxml and located at the root path of any source package (typically folder main_sources created by Console).
 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
 This extension is compatible with AIP versions 8.3.52 and above. 
-It requires com.castsoftware.mainframe extension version 1.2.2-funcrel or later.
-
 It relies on Extension SDK.
 
 <a name="SupportedDBMS"></a>
