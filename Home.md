@@ -34,7 +34,7 @@ Each object type has a set of Reference Patterns used to create the objects. Eac
 All patterns, including caller name filters and file filters, must be expressed as <![CDATA[ .... ]]> fields, and all backslashes must be doubled For replacements, match groups are noted $0, $1, $2, ... (not \0, \1, ...)
 
 File **EXAMPLE_com.castsoftware.labs.missingobjects.config.castxml** provides an example for the use of every possible field in the reference pattern configuration.
-
+![configuration file](https://github.com/CAST-Extend/com.castsoftware.labs.missingobjects/blob/main/EXAMPLE_com.castsoftware.labs.missingobjects.config.castxml)
 The configuration read in the file will be dumped into the main Application Extension log file.
 
 <a name="Operation"></a>
@@ -63,7 +63,7 @@ The execution of the reference pattern will create a Smart Reference Finder log 
 # What results can you expect?
 New objects will be created.
 Optionnally new links will be created from the objects containing the matches to the new objects
-
+![Results](https://github.com/CAST-Extend/com.castsoftware.labs.missingobjects/blob/main/MissingObjects-KBExplorer.png)
 <a name="KnownIssues"></a>
 # Known issues
 none     
