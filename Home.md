@@ -33,8 +33,8 @@ Each object type has a set of Reference Patterns used to create the objects. Eac
 
 All patterns, including caller name filters and file filters, must be expressed as <![CDATA[ .... ]]> fields, and all backslashes must be doubled For replacements, match groups are noted $0, $1, $2, ... (not \0, \1, ...)
 
-File **EXAMPLE_com.castsoftware.labs.missingobjects.config.castxml** provides an example for the use of every possible field in the reference pattern configuration.
-![configuration file](https://github.com/CAST-Extend/com.castsoftware.labs.missingobjects/blob/main/EXAMPLE_com.castsoftware.labs.missingobjects.config.castxml)
+File [Example Configuration File](https://github.com/CAST-Extend/com.castsoftware.labs.missingobjects/blob/main/EXAMPLE_com.castsoftware.labs.missingobjects.config.castxml) provides an example for the use of every possible field in the reference pattern configuration.
+
 The configuration read in the file will be dumped into the main Application Extension log file.
 
 <a name="Operation"></a>
