@@ -8,7 +8,7 @@ Welcome to the com.castsoftware.labs.missingobjects wiki!
 - [Configuration instructions](#Configuration)
 - [Operation instructions](#Operation)
    - [Analysis processing](#Analysis)
-   - [Checks to be performed upon analysis](#Checks)
+   - [Logs and intermediate files](#Checks)
 - [What results can you expect?](#expect)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
