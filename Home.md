@@ -65,9 +65,9 @@ At End of the analysis, the Extension Point "End Application" is launched.
 
 <a name="Checks"></a>
 ## Logs and intermediate files
-The extension will create a Java property file in the LISA folder for each of the reference patterns. This property file is the input of the Smart Reference Finder. It can be found as &lt;LISA_FOLDER&gt;/&lt;application_uuid&gt;/com.castsoftware.labs.missing.objects/ref_finder_&lt;PATTERN_ID&gt;.properties.
+The extension will create a Java property file in the LISA folder for each of the reference patterns. This property file is the input of the Smart Reference Finder. It can be found as *&lt;LISA_FOLDER&gt;/&lt;application_uuid&gt;/com.castsoftware.labs.missing.objects/ref_finder_&lt;PATTERN_ID&gt;.properties*.
 
-The execution of the reference pattern will create a Smart Reference Finder log file. The log file can be found as &lt;LISA_FOLDER&gt;/&lt;application_uuid&gt;/com.castsoftware.labs.missing.objects/logs/ref_finder_&lt;PATTERN_ID&gt;.log. The configuration of the reference pattern as read from the property file will be dumped into this log file.
+The execution of the reference pattern will create a Smart Reference Finder log file. The log file can be found as *&lt;LISA_FOLDER&gt;/&lt;application_uuid&gt;/com.castsoftware.labs.missing.objects/logs/ref_finder_&lt;PATTERN_ID&gt;.log*. The configuration of the reference pattern as read from the property file will be dumped into this log file.
 
 
 <a name="expect"></a>
