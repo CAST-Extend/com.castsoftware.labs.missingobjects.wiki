@@ -16,7 +16,7 @@ Welcome to the com.castsoftware.labs.missingobjects wiki!
 
 <a name="introduction"></a>
 # Introduction 
-This extension provides support for creating missing objects based on reference patterns. It relies on a global configuration file named _com.castsoftware.labs.missingobjects.config.castxml_ and located at the root path of any source package (typically folder main_sources created by Console).
+This extension provides support for creating missing objects based on reference patterns. It relies on a global configuration file named _com.castsoftware.labs.missingobjects.config.castxml_ and located at the root path of any source package (typically folder *main_sources* created by Console).
 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
