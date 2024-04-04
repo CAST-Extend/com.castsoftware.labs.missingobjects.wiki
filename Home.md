@@ -26,16 +26,16 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 <a name="Configuration"></a>
 # Configuration instructions
 
-Once registered, this extension is integrated to the normal process of CAST Analysis.  
+The configuration is organized by object types. In this version, the object types must inherit metamodel category CAST_SQL_MetricableQuery (139018).
 
-Configuration requirements: 
-- One of the "Save data..." option has to be selected in the Mainframe Analysis Configuration as highlighted in yellow on the drop-down list below
+Each object type has a set of Reference Patterns used to create the objects. Each reference pattern has a UNIQUE pattern_id. Each pair (parent, match) of the patterns will lead to the creation of a new object, whose parent is the object containing the match. The name of the object will be the pattern_id suffixed by a number. The text of the match will be stored in property CAST_SQL_MetricableQuery.sqlQuery(138293) of the object. For each pattern, an optional link type attribute also allows, if defined, to create a link from the parent to the object.
 
-![Required analysis option "Data to generate"](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.linkmovedata/blob/0531c5513d524c7a0d88bce92628292fda5e90d7/MainframeAnalysisOptions.png)
+All patterns, including caller name filters and file filters, must be expressed as <![CDATA[ .... ]]> fields, and all backslashes must be doubled For replacements, match groups are noted $0, $1, $2, ... (not \0, \1, ...)
 
-- Furthermore, the extension will also consider COBOL Literal or COBOL Conditional Test artifacts for the creation of links, only if the corresponding "Save cobol literal" and/or "Save cobol conditional test" options are selected:
+File EXAMPLE_com.castsoftware.labs.missingobjects.config.castxml provides an example for the use of every possible field in the reference pattern configuration.
 
-![Additional option to consider](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.linkmovedata/blob/f2de47d8db25d4c98c0b2588c8ce67a247a1b845/MainframeAnalysisOptions2.png)
+The configuration read in the file will be dumped into the main ApplicationExtensions log file.
+
 
 <a name="Operation"></a>
 # Operation instructions
