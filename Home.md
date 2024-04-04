@@ -73,6 +73,7 @@ none
 * Object types must inherit category **CAST_SQL_MetricableQuery(139018)**
 * The text of the matches is sorted in a specific property of this category (**CAST_SQL_MetricableQuery.sqlQuery(138293)**)
 * Reference Patterns are run separately one after another : performance could be optimized by parsing files only once for multiple patterns
+* The configuration file must be delivered within the source
 
 
 <a name="RN"></a>
