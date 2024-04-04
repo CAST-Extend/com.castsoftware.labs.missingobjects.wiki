@@ -42,7 +42,7 @@ It is organized by object types. In this version, the object types must inherit 
 
 Each object type has a set of Reference Patterns used to create the objects. Each reference pattern has a *unique* pattern_id. Each pair (parent, match) of the patterns will lead to the creation of a new object, whose parent is the object containing the match. The name of the object will be the pattern_id suffixed by a number. The text of the match will be stored in property **CAST_SQL_MetricableQuery.sqlQuery(138293)** of the object. For each pattern, an optional link type attribute also allows, if defined, to create a link from the parent to the object.
 
-All patterns, including caller name filters and file filters, must be expressed as &lt;![CDATA[ .... ]]&gt; fields, and all backslashes must be doubled For replacements, match groups are noted $0, $1, $2, ... (not \0, \1, ...)
+All patterns, including caller name filters and file filters, must be expressed as &lt;![CDATA[ .... ]]&gt; fields, and all backslashes must be doubled. For replacements, match groups are noted $0, $1, $2, ... (not \0, \1, ...)
 
 File [Example Configuration File](https://github.com/CAST-Extend/com.castsoftware.labs.missingobjects/blob/main/EXAMPLE_com.castsoftware.labs.missingobjects.config.castxml) provides an example for the use of every possible field in the reference pattern configuration.
 
