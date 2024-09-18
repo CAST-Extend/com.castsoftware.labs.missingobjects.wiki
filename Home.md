@@ -82,7 +82,7 @@ none
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 * Object types must inherit category **CAST_SQL_MetricableQuery(139018)**
-* The text of the matches is stored in a specific property of this category (**CAST_SQL_MetricableQuery.sqlQuery(138293)**)
+* The text of the matches is stored in a specific property of this category (**sqlQuery(138293)**)
 * Reference Patterns are run separately one after another : performance could be optimized by parsing files only once for multiple patterns
 * The configuration file must be delivered within the source
 
@@ -95,8 +95,8 @@ none
 
 ## Version 1.0.1 Release Notes
 *  Object types must inherit one of the following categories : 
-  * *  **CAST_SQL_MetricableQuery(139018)**
-  * *  **CAST_ResourceService(141964)**
+  *  **CAST_SQL_MetricableQuery(139018)**
+  *  **CAST_ResourceService(141964)**
 *  The text of the matches is stored **by default** in respective properties: 
   *  **sqlQuery(138293)**
   *  **uri(140552)**
