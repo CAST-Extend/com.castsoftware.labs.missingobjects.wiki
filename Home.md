@@ -95,8 +95,8 @@ none
 
 ## Version 1.0.1 Release Notes
 *  Object types must inherit one of the following categories : 
-  *  **CAST_SQL_MetricableQuery(139018)**
-  *  **CAST_ResourceService(141964)**
+  * *  **CAST_SQL_MetricableQuery(139018)**
+  * *  **CAST_ResourceService(141964)**
 *  The text of the matches is stored **by default** in respective properties: 
   *  **sqlQuery(138293)**
   *  **uri(140552)**
