@@ -82,7 +82,7 @@ none
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 * Object types must inherit category **CAST_SQL_MetricableQuery(139018)**
-* The text of the matches is sorted in a specific property of this category (**CAST_SQL_MetricableQuery.sqlQuery(138293)**)
+* The text of the matches is stored in a specific property of this category (**CAST_SQL_MetricableQuery.sqlQuery(138293)**)
 * Reference Patterns are run separately one after another : performance could be optimized by parsing files only once for multiple patterns
 * The configuration file must be delivered within the source
 
@@ -93,3 +93,15 @@ none
 ## Version 1.0.0 Release Notes
 * First published version.
 
+## Version 1.0.1 Release Notes
+*  Object types must inherit one of the following categories : 
+  * **CAST_SQL_MetricableQuery(139018)** 
+  * **CAST_ResourceService(141964)**
+*  The text of the matches is stored **by default** in respective properties: 
+  * **CAST_SQL_MetricableQuery.sqlQuery(138293)**
+  * **CAST_ResourceService.uri(141964)**
+  However, this property can be overriden in configuration file by attribute: ****<ObjectType property="">**** (property name should be inserted)
+* The text of the matches can also be assigned to the names of the objects. **By default**, this feature is activated depending on the object category:
+  * **CAST_SQL_MetricableQuery.sqlQuery(138293)** : not activated by default. In this case, the objects will have generic names (ex : _CAST_SQLNamedQuery<1>_)
+  * **CAST_ResourceService.uri(141964)** : activated by default
+  However, this behaviour can be overriden in configuration file by attribute: ****<ObjectType nameismatch="">**** (boolean)
