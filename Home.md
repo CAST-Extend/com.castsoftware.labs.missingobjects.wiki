@@ -103,7 +103,8 @@ none
 
    However, this property can be overriden in configuration file by attribute ****&lt;ObjectType property=""&gt;**** (property name should be inserted)
 * The text of the matches can also be assigned to the names of the objects. **By default**, this feature is activated depending on the object category:
-  * **CAST_SQL_MetricableQuery** : not activated by default. In this case, the objects will have generic names (ex : _CAST_SQLNamedQuery<1>_)
-  * **CAST_ResourceService** : activated by default
+  * **CAST_SQL_MetricableQuery** : **not activated** by default. In this case, the objects will have generic names (ex : _CAST_SQLNamedQuery<1>_)
+  * **CAST_ResourceService** : **activated** by default
 
-  However, this behaviour can be overriden in configuration file by attribute: ****<ObjectType nameismatch="">**** (boolean)
+  However, this behaviour can be overriden in configuration file by attribute: ****&lt;ObjectType nameismatch=""&gt;**** (boolean)
+
