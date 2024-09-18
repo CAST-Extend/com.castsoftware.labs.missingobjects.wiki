@@ -100,8 +100,8 @@ none
 *  The text of the matches is stored **by default** in respective properties: 
    *  **sqlQuery(138293)**
    *  **uri(140552)**
-  However, this property can be overriden in configuration file by attribute: ****<ObjectType property="">**** (property name should be inserted)
+However, this property can be overriden in configuration file by attribute: ****<ObjectType property="">**** (property name should be inserted)
 * The text of the matches can also be assigned to the names of the objects. **By default**, this feature is activated depending on the object category:
-  * **CAST_SQL_MetricableQuery.sqlQuery(138293)** : not activated by default. In this case, the objects will have generic names (ex : _CAST_SQLNamedQuery<1>_)
-  * **CAST_ResourceService.uri(141964)** : activated by default
+  * **CAST_SQL_MetricableQuery** : not activated by default. In this case, the objects will have generic names (ex : _CAST_SQLNamedQuery<1>_)
+  * **CAST_ResourceService** : activated by default
   However, this behaviour can be overriden in configuration file by attribute: ****<ObjectType nameismatch="">**** (boolean)
