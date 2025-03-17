@@ -16,7 +16,7 @@ Welcome to the com.castsoftware.labs.tools.smartreffinder wiki!
 
 <a name="introduction"></a>
 # Introduction 
-This extension provides support for creating missing links based on reference patterns. It relies on a tool called Smart Reference Finder that users must configure for their case. The configuration file should be named smart_ref_finder.properties and located in subfolder SmartRefFinder of the extension.   
+This extension provides support for creating missing links based on reference patterns. It relies on a tool called **Smart Reference Finder** that users must configure for their case. The configuration file should be named smart_ref_finder.properties and located in subfolder SmartRefFinder of the extension.   
 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
